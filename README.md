@@ -16,6 +16,14 @@ Every forecast is committed before its outcome is public, and no entry is ever e
 git clone https://github.com/dinkycoder/kirksey-ledger && cd kirksey-ledger && git log --follow --format="%H %cI %s" -- forecasts/
 ```
 
+## Proof of time
+
+| Entry | First commit | SHA-256 of the entry file |
+|---|---|---|
+| 001 | `efad4d279ae2f85bd75b31a355af5045f475c173` | `9e69f3f6cfa14323ac69c027a30136803ac5cb73bcc11e85fccc20ce84bcc496` |
+
+Git's own dates can be rewritten, so the independent record is GitHub's log of the push, shown on this repository's [Activity page](https://github.com/dinkycoder/kirksey-ledger/activity). Further proofs are added here as they are made.
+
 ## How to read an entry
 
 Each entry carries three probabilities. The **base rate** comes from a fixed formula applied to past cases. The **agent** number is the AI system's own estimate. The **final** number is approved by a named person and is the firm's forecast. All three earn a Brier score when the question resolves. Lower is better, and a forecaster who always says 50% scores 0.25.
